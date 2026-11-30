@@ -11,6 +11,7 @@ require('assets/utils/age.php');
 $langs = ['fr', 'en', 'ja'];
 $aLang = $_SERVER['HTTP_ACCEPT_LANGUAGE'] ?? 'en';
 $lang = strtolower(substr($aLang, 0, 2));
+$email = 'celeste@katsuu04.dev';
 
 //---------- "if", "then", "else"..
 // languages set in browser

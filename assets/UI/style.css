@@ -9,7 +9,8 @@ html {
     margin-block: 0;
 }
 .index.body.me p,
-.index.body.website p {
+.index.body.website p,
+.index.body.contact p {
     margin-bottom: 0;
 }
 .index.body {
@@ -18,7 +19,7 @@ html {
 }
 .index.body.me,
 .index.body.website,
-.index.body.projects {
+.index.body.contact {
     border: thick double #6b6b6b;
     max-width: 500px
 }
@@ -34,14 +35,14 @@ html {
     text-align: center;
 }
 .index.body.me h4,
-.index.body.projects h4 {
+.index.body.contact h4 {
     text-align: end;
 }
 @media (max-width: 600px) {
     .index.body.me,
     .index.body.website,
-    .index.body.projects {
-        max-width: 300px;
+    .index.body.contact {
+        max-width: 328px;
         width: 100%;
     }
 }
@@ -52,7 +53,7 @@ html {
     }
     .index.body.me,
     .index.body.website,
-    .index.body.projects {
+    .index.body.contact {
         border-color: #fad;
     }
     a {

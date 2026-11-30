@@ -11,6 +11,6 @@ return [
     'index.body.website.title' => 'h',
     'index.body.website.desc' => 'i',
     'index.body.another' => 'j',
-    'index.body.projects.title' => 'k',
-    'index.body.projects.desc' => 'l'
+    'index.body.contact.title' => 'k',
+    'index.body.contact.desc' => "l <a href='mailto:{$email}'>{$email}</a>"
 ];?>
