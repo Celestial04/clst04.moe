@@ -56,7 +56,7 @@ html {
     .index.body.contact {
         border-color: #fad;
     }
-    a {
+    a, hr {
         color: #faf;
     }
 }

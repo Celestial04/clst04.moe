@@ -12,5 +12,7 @@ return [
     'index.body.website.desc' => 'i',
     'index.body.another' => 'j',
     'index.body.contact.title' => 'k',
-    'index.body.contact.desc' => "l <a href='mailto:{$email}'>{$email}</a>"
+    'index.body.contact.desc' => "l <a href='mailto:{$email}'>{$email}</a>",
+    'index.body.question.body.q.1' => 'm',
+    'index.body.question.body.a.1' => 'n'
 ];?>
